@@ -7,7 +7,7 @@ export default function Footer() {
                 </h5>
 
                 <div className="mx-4 flex flex-col gap-4 font-fira mt-8">
-                    <a href="https://linkedin.com/in/suryateja222">LinkedIn</a>
+                    <a href="https://www.linkedin.com/in/suryadw/">LinkedIn</a>
                     <a href="https://twitter.com/surya_teja_222">Twitter</a>
                     <a href="https://www.instagram.com/surya_teja_222/">
                         Instagram
